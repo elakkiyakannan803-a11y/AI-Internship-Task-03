@@ -1,0 +1,25 @@
+AI Internship – Task 03
+Evaluate Grounded Responses
+
+Assumptions:
+1. The practice dataset contains synthetic support questions.
+2. The expected answers and expected actions are treated as reference values.
+3. The observed results used in the baseline evaluation are simulated.
+4. Three validation cases are used for demonstration.
+
+Limitations:
+1. No real AI model is connected to this evaluation.
+2. The dataset contains only 24 records.
+3. The validation cases are limited to normal, billing, and unknown requests.
+4. The evaluation does not represent real customer support performance.
+5. More independent test cases are required for reliable evaluation.
+
+Tools:
+Python, Google Colab, Pandas.
+
+Output Files:
+evaluation-table.csv
+validation-results.csv
+
+Conclusion:
+This project demonstrates a basic response evaluation and validation workflow using synthetic practice data.
